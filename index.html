@@ -1,43 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Will You Be My Valentine? 💖</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-    <meta property="og:title" content="Will You Be My Valentine?">
-    <meta property="og:description" content="A little surprise just for you...">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Will You Be My Valentine? 💖</title>
+
+<link rel="stylesheet" href="css/styles.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<meta property="og:title" content="Will You Be My Valentine?">
+<meta property="og:description" content="A little surprise just for you 💖">
+<meta name="author" content="Mwananyina Bwalya">
+
 </head>
+
 <body>
-    <div class="heart-cursor"></div>
 
-    <div class="container">
-        <h1>Hey <span id="name">[Their Name]</span>, I've got a question... 💕</h1>
+<main class="page">
 
-        <div class="card" id="questionCard">
-            <p class="intro">I made this just for you...</p>
-            <div class="buttons">
-                <button id="yesBtn" aria-label="Say Yes!">Yes! 😍💖</button>
-                <button id="noBtn" aria-label="No button (good luck)">No 😭</button>
-            </div>
-        </div>
+<section class="container">
 
-        <div id="celebration" class="hidden">
-            <div class="love-reveal">
-                <div class="big-heart">❤️</div>
-                <h2 id="revealTitle">You said YES!!!</h2>
-                <p id="typewriter" class="typewriter"></p>
-                <div class="petals-container" id="petals"></div>
-            </div>
-            <canvas id="confettiCanvas"></canvas>
-        </div>
-    </div>
+<h1 class="headline">
+Hey <span id="name">beautiful</span> 💕
+</h1>
 
-    <div class="floating-notes" id="notes"></div>
+<div class="card" id="questionCard">
 
-    <script src="script.js"></script>
+<p class="intro">
+Will you be my Valentine?
+</p>
+
+<div class="buttons" id="buttonsArea">
+
+<button
+id="yesBtn"
+class="btn btn-yes"
+aria-label="Say yes"
+>
+Yes! 😍
+</button>
+
+<button
+id="noBtn"
+class="btn btn-no"
+aria-label="Say no"
+>
+No 😭
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="celebration" class="celebration hidden" aria-live="polite">
+
+<div class="celebration-inner">
+
+<div class="big-heart">
+❤️
+</div>
+
+<h2 class="reveal-title">
+You said YES!
+</h2>
+
+<p id="typewriter" class="message"></p>
+
+</div>
+
+<canvas id="confettiCanvas"></canvas>
+
+<div id="petals"></div>
+
+</section>
+
+<div id="notes" class="floating-notes"></div>
+
+</main>
+
+<script src="js/script.js"></script>
+
 </body>
 </html>
